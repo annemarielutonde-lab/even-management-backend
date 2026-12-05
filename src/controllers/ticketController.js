@@ -143,7 +143,7 @@ exports.getTicketsByUserId = async (req, res) => {
       })
     );
 
-    res.status{200}.json(ticketsList);
+    res.status(200).json(ticketsList);
   
   } catch (error) {
     res.status(500).json({ error: error.message });
